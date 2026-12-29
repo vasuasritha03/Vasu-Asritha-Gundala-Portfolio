@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of Vasu Asritha Gundala — Aspiring Python Developer and final-year B.Tech AI & Data Science student based in Nellore, Andhra Pradesh, India."
+  />
+  <meta name="author" content="Vasu Asritha Gundala" />
+  <title>Vasu Asritha Gundala | Aspiring Python Developer</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans (UI) & JetBrains Mono (technical accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome Icons (Free CDN) -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle Ambient Background Glows -->
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <!-- ========================
+       STICKY NAVIGATION BAR
+       ======================== -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" aria-label="Vasu Asritha Gundala Home">
+        <span class="brand-mark">VA</span>
+        <span class="brand-text">Vasu<span class="gradient-text">.dev</span></span>
+      </a>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========================
+         HERO / HOME SECTION
+         ======================== -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="hero-greeting">
+            <span class="status-dot" aria-hidden="true"></span>
+            Welcome to my portfolio
+          </p>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Vasu Asritha Gundala</span>.
+          </h1>
+
+          <p class="hero-subtitle">
+            Aspiring Python Developer | AI &amp; Data Science Student.
+          </p>
+
+          <!-- Typing Animation Line -->
+          <div class="typed-wrapper" aria-live="polite">
+            <span class="typed-prefix">Focused on</span>
+            <span class="typed-text" id="typed-text">Python Programming</span>
+            <span class="typed-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-description">
+            I am a motivated and hardworking final-year B.Tech student specializing in
+            Artificial Intelligence and Data Science. I am passionate about Python
+            programming, data analysis, and software development. I enjoy learning new
+            technologies and building practical projects.
+          </p>
+
+          <!-- Call to Action Buttons -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-code" aria-hidden="true"></i>
+              View My Projects
+            </a>
+            <a
+              href="resume/Vasu_Asritha_Resume.pdf"
+              download="Vasu_Asritha_Resume.pdf"
+              class="btn btn-secondary"
+            >
+              <i class="fa-solid fa-download" aria-hidden="true"></i>
+              Download Resume
+            </a>
+          </div>
+
+          <!-- Quick Social & Location Strip -->
+          <div class="hero-meta">
+            <span class="meta-location">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              Nellore, Andhra Pradesh, India
+            </span>
+            <div class="social-pills">
+              <a
+                href="mailto:vasuasritha03@gmail.com"
+                class="social-pill"
+                aria-label="Email Vasu Asritha Gundala"
+                title="Email"
+              >
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/vasu-asritha"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill"
+                aria-label="LinkedIn Profile"
+                title="LinkedIn"
+              >
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://github.com/vasuasritha03"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill"
+                aria-label="GitHub Profile"
+                title="GitHub"
+              >
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Image Placeholder -->
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="profile-frame">
+            <div class="profile-ring" aria-hidden="true"></div>
+            <img
+              src="assets/profile.png"
+              alt="Portrait placeholder for Vasu Asritha Gundala"
+              class="profile-image"
+              width="380"
+              height="380"
+            />
+            <div class="floating-badge badge-top">
+              <i class="fa-brands fa-python" aria-hidden="true"></i>
+              <span>Python</span>
+            </div>
+            <div class="floating-badge badge-bottom">
+              <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+              <span>AI &amp; Data Science</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Down Hint -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ========================
+         ABOUT ME SECTION
+         ======================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get To Know Me</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <p class="about-lead">
+              I am pursuing my B.Tech in <strong>Artificial Intelligence &amp; Data Science</strong>
+              at Sree Venkateswara College of Engineering, Nellore (2023–2027).
+            </p>
+            <p class="about-text">
+              With a strong foundation in Python programming, SQL, and analytical thinking, I
+              love turning raw data into meaningful insights and writing clean, logical code.
+              My career interests lie in Python development, problem-solving, database
+              management, and practical software development.
+            </p>
+            <p class="about-text">
+              Through academic projects like House Price Prediction and my Python programming
+              internship at TechVedhu, I continue to strengthen my debugging, logical
+              programming, and collaborative teamwork skills as I prepare for IT placements and
+              fresher developer roles.
+            </p>
+
+            <div class="about-highlights">
+              <span class="highlight-chip">
+                <i class="fa-brands fa-python" aria-hidden="true"></i> Python Programming
+              </span>
+              <span class="highlight-chip">
+                <i class="fa-solid fa-database" aria-hidden="true"></i> SQL &amp; MySQL
+              </span>
+              <span class="highlight-chip">
+                <i class="fa-solid fa-brain" aria-hidden="true"></i> Problem Solving
+              </span>
+              <span class="highlight-chip">
+                <i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Software Development
+              </span>
+            </div>
+          </div>
+
+          <!-- Animated Statistics Cards -->
+          <div class="stats-grid reveal reveal-delay-1">
+            <article class="stat-card">
+              <div class="stat-icon">
+                <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+              </div>
+              <p class="stat-value">2023–2027</p>
+              <h3 class="stat-label">B.Tech</h3>
+              <p class="stat-sub">AI &amp; Data Science</p>
+            </article>
+
+            <article class="stat-card stat-card-accent">
+              <div class="stat-icon">
+                <i class="fa-solid fa-award" aria-hidden="true"></i>
+              </div>
+              <p class="stat-value" data-count-target="7.71" data-decimals="2">7.71</p>
+              <h3 class="stat-label">CGPA</h3>
+              <p class="stat-sub">Academic Performance</p>
+            </article>
+
+            <article class="stat-card stat-card-wide">
+              <div class="stat-icon">
+                <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+              </div>
+              <p class="stat-value">TechVedhu</p>
+              <h3 class="stat-label">Programming Internship</h3>
+              <p class="stat-sub">Python Programming Intern</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         EDUCATION SECTION
+         ======================== -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Academic Journey</span>
+          <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+        </div>
+
+        <div class="timeline">
+          <!-- B.Tech -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-date">
+                  <i class="fa-regular fa-calendar" aria-hidden="true"></i> 2023–2027
+                </span>
+                <span class="timeline-score">CGPA: 7.71</span>
+              </div>
+              <h3 class="timeline-title">B.Tech – Artificial Intelligence &amp; Data Science</h3>
+              <p class="timeline-institution">
+                <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+                Sree Venkateswara College of Engineering, Nellore
+              </p>
+            </div>
+          </article>
+
+          <!-- Intermediate -->
+          <article class="timeline-item reveal reveal-delay-1">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="fa-solid fa-school"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-date">
+                  <i class="fa-regular fa-calendar" aria-hidden="true"></i> 2021–2023
+                </span>
+                <span class="timeline-score">78.4%</span>
+              </div>
+              <h3 class="timeline-title">Intermediate – MPC</h3>
+              <p class="timeline-institution">
+                <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+                Sri Raghavendra Junior College
+              </p>
+            </div>
+          </article>
+
+          <!-- SSC -->
+          <article class="timeline-item reveal reveal-delay-2">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="fa-solid fa-book-open"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-date">
+                  <i class="fa-regular fa-calendar" aria-hidden="true"></i> 2021
+                </span>
+                <span class="timeline-score">93.8%</span>
+              </div>
+              <h3 class="timeline-title">SSC – 10th Class</h3>
+              <p class="timeline-institution">
+                <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+                Z.P.P. Girls High School
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         TECHNICAL SKILLS SECTION
+         ======================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Core Competencies</span>
+          <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">
+            Languages, databases, Python libraries, developer tools, and soft skills I work with.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming -->
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <i class="fa-brands fa-python" aria-hidden="true"></i>
+              </div>
+              <h3>Programming</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="fa-brands fa-python" aria-hidden="true"></i> Python</li>
+            </ul>
+          </article>
+
+          <!-- Web Technologies -->
+          <article class="skill-card reveal reveal-delay-1">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <i class="fa-solid fa-globe" aria-hidden="true"></i>
+              </div>
+              <h3>Web Technologies</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="fa-brands fa-html5" aria-hidden="true"></i> HTML</li>
+              <li class="skill-tag"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i> CSS</li>
+            </ul>
+          </article>
+
+          <!-- Databases -->
+          <article class="skill-card reveal reveal-delay-2">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <i class="fa-solid fa-database" aria-hidden="true"></i>
+              </div>
+              <h3>Databases</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="fa-solid fa-table" aria-hidden="true"></i> SQL</li>
+              <li class="skill-tag"><i class="fa-solid fa-server" aria-hidden="true"></i> MySQL</li>
+            </ul>
+          </article>
+
+          <!-- Python Libraries -->
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <i class="fa-solid fa-chart-pie" aria-hidden="true"></i>
+              </div>
+              <h3>Python Libraries</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="fa-solid fa-table-columns" aria-hidden="true"></i> Pandas</li>
+              <li class="skill-tag"><i class="fa-solid fa-square-root-variable" aria-hidden="true"></i> NumPy</li>
+              <li class="skill-tag"><i class="fa-solid fa-chart-column" aria-hidden="true"></i> Matplotlib</li>
+            </ul>
+          </article>
+
+          <!-- Tools -->
+          <article class="skill-card reveal reveal-delay-1">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
+              </div>
+              <h3>Tools</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="fa-brands fa-git-alt" aria-hidden="true"></i> Git</li>
+              <li class="skill-tag"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</li>
+              <li class="skill-tag"><i class="fa-solid fa-code" aria-hidden="true"></i> VS Code</li>
+            </ul>
+          </article>
+
+          <!-- Soft Skills -->
+          <article class="skill-card reveal reveal-delay-2">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <i class="fa-solid fa-users" aria-hidden="true"></i>
+              </div>
+              <h3>Soft Skills</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag"><i class="fa-solid fa-comments" aria-hidden="true"></i> Communication</li>
+              <li class="skill-tag"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Problem Solving</li>
+              <li class="skill-tag"><i class="fa-solid fa-handshake" aria-hidden="true"></i> Teamwork</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         PROJECTS SECTION
+         ======================== -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Featured Work</span>
+          <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+        </div>
+
+        <article class="project-card reveal">
+          <div class="project-media">
+            <img
+              src="assets/project.png"
+              alt="House Price Prediction data analysis dashboard placeholder"
+              class="project-image"
+              width="640"
+              height="360"
+            />
+            <span class="project-badge">
+              <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+              Data Analysis
+            </span>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">House Price Prediction</h3>
+
+            <ul class="project-points">
+              <li>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <span>Analyzed a Home Price Dataset containing 2,000 records and 10 variables.</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <span>Performed data cleaning, preprocessing, transformation, and visualization.</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <span>Analyzed property, location, condition, and pricing attributes.</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                <span>Generated insights using grouping, correlation analysis, and visualizations.</span>
+              </li>
+            </ul>
+
+            <div class="project-tech">
+              <h4 class="tech-heading">Technologies Used</h4>
+              <div class="tech-list">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge">Pandas</span>
+                <span class="tech-badge">NumPy</span>
+                <span class="tech-badge">Matplotlib</span>
+              </div>
+            </div>
+
+            <!-- Placeholder link: Replace href below with the specific project repository URL later -->
+            <div class="project-actions">
+              <a
+                href="https://github.com/vasuasritha03"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                title="Update this link with your House Price Prediction repository URL"
+              >
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                View on GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========================
+         INTERNSHIP EXPERIENCE
+         ======================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Practical Exposure</span>
+          <h2 class="section-title">Internship <span class="gradient-text">Experience</span></h2>
+        </div>
+
+        <article class="experience-card reveal">
+          <div class="experience-header">
+            <div class="experience-icon">
+              <i class="fa-brands fa-python" aria-hidden="true"></i>
+            </div>
+            <div>
+              <span class="experience-pill">Programming Internship</span>
+              <h3 class="experience-role">Python Programming Intern</h3>
+              <p class="experience-company">
+                <i class="fa-solid fa-building" aria-hidden="true"></i>
+                TechVedhu
+              </p>
+            </div>
+          </div>
+
+          <ul class="experience-list">
+            <li>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              <span>Developed Python programs using core Python concepts.</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              <span>Practiced data structures, functions, and OOP.</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              <span>Improved problem-solving, debugging, and logical programming skills.</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              <span>Applied Python concepts to practical programming problems.</span>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========================
+         CERTIFICATIONS SECTION
+         ======================== -->
+    <section class="section section-alt" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">My <span class="gradient-text">Certifications</span></h2>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card reveal">
+            <div class="cert-icon">
+              <i class="fa-solid fa-robot" aria-hidden="true"></i>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">
+                <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+                IBM SkillsBuild
+              </span>
+              <h3 class="cert-title">AI Fundamentals</h3>
+              <p class="cert-desc">Foundations for Understanding AI.</p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal reveal-delay-1">
+            <div class="cert-icon">
+              <i class="fa-solid fa-user-tie" aria-hidden="true"></i>
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">
+                <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+                IBM SkillsBuild
+              </span>
+              <h3 class="cert-title">LifeLong Professional Skills</h3>
+              <p class="cert-desc">Professional growth, collaboration, and workplace readiness.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         CONTACT ME SECTION
+         ======================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">
+            I am open to fresher opportunities, internships, and collaborative Python projects.
+            Feel free to reach out!
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Column -->
+          <div class="contact-info reveal">
+            <a href="mailto:vasuasritha03@gmail.com" class="info-card">
+              <div class="info-icon">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3 class="info-label">Email</h3>
+                <p class="info-value">vasuasritha03@gmail.com</p>
+              </div>
+            </a>
+
+            <a href="tel:+919182871424" class="info-card">
+              <div class="info-icon">
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3 class="info-label">Phone</h3>
+                <p class="info-value">+91-9182871424</p>
+              </div>
+            </a>
+
+            <div class="info-card">
+              <div class="info-icon">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3 class="info-label">Location</h3>
+                <p class="info-value">Nellore, Andhra Pradesh</p>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="contact-buttons">
+              <a href="mailto:vasuasritha03@gmail.com" class="btn btn-primary">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                Email Me
+              </a>
+              <a
+                href="https://www.linkedin.com/in/vasu-asritha"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                LinkedIn
+              </a>
+              <a
+                href="https://github.com/vasuasritha03"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                GitHub
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <form class="contact-form reveal reveal-delay-1" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your full name"
+                  autocomplete="name"
+                  required
+                />
+                <small class="error-message" id="name-error" role="alert"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+                <small class="error-message" id="email-error" role="alert"></small>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Internship / Job Opportunity / Collaboration"
+                required
+              />
+              <small class="error-message" id="subject-error" role="alert"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+              <small class="error-message" id="message-error" role="alert"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              Send Message
+            </button>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================
+       FOOTER
+       ======================== -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p class="footer-credit">
+        Designed &amp; Developed by <strong>Vasu Asritha Gundala</strong>.
+      </p>
+
+      <div class="footer-socials">
+        <a
+          href="mailto:vasuasritha03@gmail.com"
+          aria-label="Email"
+          title="Email"
+        >
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/vasu-asritha"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+          title="LinkedIn"
+        >
+          <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+        </a>
+        <a
+          href="https://github.com/vasuasritha03"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+          title="GitHub"
+        >
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <p class="footer-copy">
+        &copy; <span id="current-year"></span> Vasu Asritha Gundala. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
